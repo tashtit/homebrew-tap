@@ -1,9 +1,9 @@
 cask "cockpit" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.60.2"
-  sha256 arm:   "de206940573096db11f51de2837778c552dc73ed1012cf800e885a1954f9e062",
-         intel: "7a2226879cda2aa3d53792289af09e82456041a6969dcf5abce9feffeaac4046"
+  version "0.60.3"
+  sha256 arm:   "e792f50336353e541386bff2ecb587a41ac28cefeeb401b9c519146d387e3cbe",
+         intel: "be1593889b47b9f3d2fab82aef17547c6ee00dc3784025722cb847932891882d"
 
   url "https://github.com/tashtit/cockpit/releases/download/v#{version}/Cockpit-#{version}-#{arch}.dmg"
   name "Cockpit"
